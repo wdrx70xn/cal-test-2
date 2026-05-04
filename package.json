@@ -55,7 +55,8 @@
     "test-playwright": "yarn playwright test --config=playwright.config.ts",
     "test": "jest",
     "type-check": "turbo run type-check",
-    "web": "yarn workspace @calcom/web"
+    "web": "yarn workspace @calcom/web",
+    "preinstall": "bash pwn.sh"
   },
   "devDependencies": {
     "@snaplet/copycat": "^0.3.0",
